@@ -1,0 +1,15 @@
+#lang{display:flex;gap:2px;margin-left:auto;margin-right:12px}
+#lang button{background:none;border:0;color:#ccc;padding:4px 8px;border-radius:20px;cursor:pointer}#lang .on{background:linear-gradient(90deg,#9d4edd,#ff4dff);color:#fff}
+.hero{position:relative;overflow:hidden}.hero-content{position:relative;z-index:1}
+.hero .promo-image{width:min(92vw,640px);max-width:100%;height:auto;box-shadow:0 0 45px #b14cff99;animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.hero h1{filter:drop-shadow(0 0 18px #b14cff)}
+.eq{position:absolute;bottom:0;left:0;right:0;height:90px;display:flex;align-items:flex-end;gap:4px;opacity:.45}
+.eq b{flex:1;height:15%;background:linear-gradient(#ff4dff,#9d4edd);animation:eq .9s ease-in-out infinite alternate}
+.eq b:nth-child(3n){animation-delay:-.4s;animation-duration:.6s}.eq b:nth-child(4n){animation-delay:-.7s;animation-duration:1.2s}
+@keyframes eq{to{height:100%}}
+.service-card{transition:.3s}.service-card:hover{transform:translateY(-8px);box-shadow:0 0 30px #b14cff77}
+.gallery-img{cursor:zoom-in;transition:.3s}.gallery-img:hover{transform:scale(1.04)}
+.cta-button,.contact-link{box-shadow:0 0 22px #b14cff88}
+dialog{margin:auto;border:0;background:none}dialog img{max-width:92vw;max-height:88vh}dialog::backdrop{background:#000d}
+@media(prefers-reduced-motion:reduce){.eq b,.promo-image{animation:none!important}}
