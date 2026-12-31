@@ -13,3 +13,9 @@
 .cta-button,.contact-link{box-shadow:0 0 22px #b14cff88}
 dialog{margin:auto;border:0;background:none}dialog img{max-width:92vw;max-height:88vh}dialog::backdrop{background:#000d}
 @media(prefers-reduced-motion:reduce){.eq b,.promo-image{animation:none!important}}
+@media (max-width: 768px) {
+  .nav-logo { white-space: nowrap; font-size: 1.05rem; }
+  #lang { margin-right: 6px; }
+  #lang button { padding: 3px 6px; font-size: .8rem; }
+  .hero { padding-top: 100px; }
+}
